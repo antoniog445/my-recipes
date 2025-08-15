@@ -1,0 +1,33 @@
+.navBar{
+  background-color: chocolate;
+  color:white;
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+  gap: 2rem;
+  padding: 0 1rem;
+  text-decoration: none;
+
+  position: sticky;
+  top: 0;
+  z-index: 100; /* Para que quede encima del contenido */
+}
+
+.navLinks{
+  display: flex;
+  gap: 20px;
+}
+
+.navLinks ul {
+  list-style: none;
+  padding: 0;
+}
+
+.navLinks ul:hover{
+  cursor: pointer;
+}
+
+.logo{
+  height: 60px;
+  width: 160px;
+}
